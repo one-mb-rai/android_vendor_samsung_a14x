@@ -91,5 +91,4 @@ PRODUCT_PACKAGES += \
     sensors.inputvirtual \
     sensors.sensorhub \
     libswdap \
-    vendor.samsung.hardware.thermal@1.0 \
     gpsd
